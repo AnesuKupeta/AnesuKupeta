@@ -51,7 +51,7 @@ My goal is to develop multidisciplinary engineering skills through hands-on proj
 
 ## Selected Projects
 
-### Automatic Conveyor Sorting System
+### [Automatic Conveyor Sorting System](https://github.com/AnesuKupeta/PLC-Conveyor-Sorting-System)
 
 - PLC programming using Ladder Diagram and Structured Text
 - Modbus TCP/IP industrial communication
